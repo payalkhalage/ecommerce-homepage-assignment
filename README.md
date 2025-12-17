@@ -26,7 +26,7 @@ This project is a responsive eCommerce homepage built as part of a frontend inte
 - Icons via Font Awesome
 
 ## 🚀 Live Demo
-👉 **Live Link:** (add Netlify/Vercel link here)
+👉 **Live Link:** (https://kilangihome.netlify.app)
 
 ## 📂 Setup Instructions
 1. Clone the repo
